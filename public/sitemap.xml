@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Grupo 04 - Dylan, Pablo, David - 1º SEO DAM -->
+  <!-- Nombre del Sitio Web / Proyecto = https://www.elgoldeprimera.com -->
+  
+  <!-- Página Principal -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+  <!-- ========================================== -->
+  <!-- CATEGORÍA 1: Actualidad - Dylan            -->
+  <!-- ========================================== -->
+  
+  <!-- Subcategoría 1.1: Competición y Resultados -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/la-liga/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/calendario-y-jornadas/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/clasificacion/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+  <!-- Subcategoría 1.2: Noticias y Extra -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/lesiones/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/arbitraje/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/camisetas/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/seleccion-nacional/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+
+  <!-- ========================================== -->
+  <!-- CATEGORÍA 2: Estadísticas - Pablo          -->
+  <!-- ========================================== -->
+
+  <!-- Subcategoría 2.1: Rendimiento Equipos -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/rendimiento-equipos/equipo-mas-goleador/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/rendimiento-equipos/equipo-que-mas-ha-encajado/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+  <!-- Subcategoría 2.2: Métricas Campo -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/goles/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/tarjetas-totales/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/asistencia-maxima-del-publico/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+
+  <!-- ========================================== -->
+  <!-- CATEGORÍA 3: Fantasy - David               -->
+  <!-- ========================================== -->
+
+  <!-- Subcategoría 3.1: Consejos Jugadas -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/fantasy/consejos-jugadas/jugada-fantasy/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+  <!-- Subcategoría 3.2: Premios y MVP -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/team-mvp/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/mvp-de-la-jornada/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/mejor-entrenador/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+
+</urlset>

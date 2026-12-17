@@ -3,64 +3,67 @@
   <url>
     <loc>https://www.elgoldeprimera.com/</loc>
   </url>
+
+  <!-- Categoría 1: Actualidad -->
   <url>
-    <loc>https://www.elgoldeprimera.com/la-liga/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/calendario/jornadas/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/la-liga/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/clasificacion/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/calendario-y-jornadas/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/actualidad/lesiones/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/competicion-y-resultados/clasificacion/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/noticias/arbitraje/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/lesiones/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/camisetas/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/arbitraje/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/selecciones/nacional/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/camisetas/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/estadisticas/goleadores/equipos/</loc>
+    <loc>https://www.elgoldeprimera.com/actualidad/noticias-y-extra/seleccion-nacional/</loc>
+  </url>
+
+  <!-- Categoría 2: Estadísticas -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/estadisticas/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/estadisticas/goles-contra/</loc>
+    <loc>https://www.elgoldeprimera.com/estadisticas/rendimiento-equipos/equipo-mas-goleador/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/estadisticas/goles/</loc>
+    <loc>https://www.elgoldeprimera.com/estadisticas/rendimiento-equipos/equipo-que-mas-ha-encajado/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/estadisticas/tarjetas/</loc>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/goles/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/estadisticas/asistencia-estadios/</loc>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/tarjetas-totales/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/fantasy/consejos-jugadas/</loc>
+    <loc>https://www.elgoldeprimera.com/estadisticas/metricas-campo/asistencia-maxima-del-publico/</loc>
+  </url>
+
+  <!-- Categoría 3: Fantasy -->
+  <url>
+    <loc>https://www.elgoldeprimera.com/fantasy/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/fantasy/team-ideal/</loc>
+    <loc>https://www.elgoldeprimera.com/fantasy/consejos-jugadas/jugada-fantasy/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/premios/mvp-jornada/</loc>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/team-mvp/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/premios/mejor-entrenador/</loc>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/mvp-de-la-jornada/</loc>
   </url>
   <url>
-    <loc>https://www.elgoldeprimera.com/resultados/</loc>
-  </url>
-  <url>
-    <loc>https://www.elgoldeprimera.com/aviso-legal/</loc>
-  </url>
-  <url>
-    <loc>https://www.elgoldeprimera.com/politica-de-privacidad/</loc>
-  </url>
-  <url>
-    <loc>https://www.elgoldeprimera.com/politica-de-cookies/</loc>
+    <loc>https://www.elgoldeprimera.com/fantasy/premios-y-mvp/mejor-entrenador/</loc>
   </url>
 </urlset>

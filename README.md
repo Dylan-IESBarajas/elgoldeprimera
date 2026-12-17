@@ -1,42 +1,55 @@
 # ElGolDePrimera
 
-Proyecto web multi-página con **Vite** y **Tailwind CSS** para la Fase II del módulo de SEO (1.º DAM), centrado en el nicho del **fútbol** (actualidad de La Liga, estadísticas y datos, y consejos/análisis para Fantasy).
+Proyecto web multipágina con Vite y Tailwind CSS para la Fase II del módulo de SEO (1.º DAM).
 
-## Integrantes del equipo
+## Integrantes
 - Dylan
 - Pablo
 - David
 
-## Arquitectura y árbol de carpetas
-- `/` (`index.html`): Portada de ElGolDePrimera.
-- `/la-liga/` (`la-liga/index.html`): Actualidad y competición de La Liga.
-- `/calendario/jornadas/` (`calendario/jornadas/index.html`): Calendario y jornadas.
-- `/actualidad/lesiones/` (`actualidad/lesiones/index.html`): Parte de lesiones.
-- `/noticias/arbitraje/` (`noticias/arbitraje/index.html`): Noticias y análisis arbitral.
-- `/resultados/` (`resultados/index.html`): Resultados de partidos.
-- `/clasificacion/` (`clasificacion/index.html`): Clasificación.
-- `/camisetas/` (`camisetas/index.html`): Camisetas y equipaciones.
-- `/estadisticas/goleadores/equipos/` (`estadisticas/goleadores/equipos/index.html`): Equipos más goleadores.
-- `/estadisticas/goles-contra/` (`estadisticas/goles-contra/index.html`): Goles en contra.
-- `/estadisticas/asistencia-estadios/` (`estadisticas/asistencia-estadios/index.html`): Asistencia en estadios.
-- `/estadisticas/goles/` (`estadisticas/goles/index.html`): Estadísticas de goles.
-- `/estadisticas/tarjetas/` (`estadisticas/tarjetas/index.html`): Tarjetas.
-- `/fantasy/consejos-jugadas/` (`fantasy/consejos-jugadas/index.html`): Consejos y jugadas Fantasy.
-- `/premios/mvp-jornada/` (`premios/mvp-jornada/index.html`): MVP de la jornada.
-- `/fantasy/team-ideal/` (`fantasy/team-ideal/index.html`): Team ideal Fantasy.
-- `/premios/mejor-entrenador/` (`premios/mejor-entrenador/index.html`): Mejor entrenador.
-- `/selecciones/nacional/` (`selecciones/nacional/index.html`): Selección nacional.
-- `public/sitemap.xml`: Mapa del sitio (`/sitemap.xml`).
-- `public/img/`: Imágenes del sitio.
-- `src/style.css`: Entrada de Tailwind CSS (`@import "tailwindcss";`).
-- `vite.config.js`: Configuración de Vite, `@tailwindcss/vite` y entradas multi-página.
+## URLs y estructura de la web
 
-## Reparto de páginas por integrante
-- **Dylan** Categoría 1 - Actualidad
-- **Pablo** Categoría 2 - Estadísticas
-- **David** Categoria 3 - Fantasy
+Las URLs siguientes coinciden con las carpetas y los archivos `index.html` del proyecto. La página de La Liga utiliza `/la-liga/`.
 
-## Uso en local
-- Desarrollo: `npm run dev`
-- Compilar para producción: `npm run build`
-- Vista previa de la compilación: `npm run preview`
+| Página | URL |
+|---|---|
+| Portada | / |
+| La Liga | /la-liga/ |
+| Calendario y jornadas | /calendario/jornadas/ |
+| Clasificación | /clasificacion/ |
+| Lesiones | /actualidad/lesiones/ |
+| Arbitraje | /noticias/arbitraje/ |
+| Camisetas | /camisetas/ |
+| Selección nacional | /selecciones/nacional/ |
+| Equipos más goleadores | /estadisticas/goleadores/equipos/ |
+| Goles encajados | /estadisticas/goles-contra/ |
+| Goles | /estadisticas/goles/ |
+| Tarjetas | /estadisticas/tarjetas/ |
+| Asistencia a estadios | /estadisticas/asistencia-estadios/ |
+| Consejos Fantasy | /fantasy/consejos-jugadas/ |
+| Equipo ideal Fantasy | /fantasy/team-ideal/ |
+| MVP de la jornada | /premios/mvp-jornada/ |
+| Mejor entrenador | /premios/mejor-entrenador/ |
+| Resultados | /resultados/ |
+| Aviso legal | /aviso-legal/ |
+| Política de privacidad | /politica-de-privacidad/ |
+| Política de cookies | /politica-de-cookies/ |
+
+## SEO y documentación
+- `public/sitemap.xml`: mapa XML con las URLs de la web.
+- `public/robots.txt`: instrucciones de rastreo y ubicación del sitemap.
+- `documentacion/diagrama-sitemap.md`: diagrama jerárquico con las URLs completas y las páginas legales.
+- Las páginas HTML incluyen título, descripción y URL canónica propios.
+- `vite.config.js`: entradas multipágina, incluidas las páginas legales.
+
+## Reparto
+- Dylan: Actualidad.
+- Pablo: Estadísticas.
+- David: Fantasy.
+
+## Comandos
+- `npm run dev`: iniciar el servidor.
+- `npm run build`: compilar la web.
+- `npm run preview`: ver la compilación.
+
+**Nota:** Las páginas legales son plantillas académicas. Antes de publicar el sitio real hay que completar los datos del titular y adaptar los textos a los servicios, formularios, analítica y cookies que se utilicen.
